@@ -33,7 +33,7 @@ features = [
 
 # musl's allocator takes a global lock; the scanner allocates from several threads at once.
 [target.'cfg(target_env = "musl")'.dependencies]
-mimalloc = { version = "0.1", default-features = false }
+mimalloc = { version = "3.7", default-features = false }
 
 [dev-dependencies]
 ruzstd = "0.9"
